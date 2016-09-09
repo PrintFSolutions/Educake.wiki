@@ -1,4 +1,4 @@
-## educake.controller.EasyDate ##
+## [educake.controller.EasyDate][EasyDate] ##
 A classe EasyDate serve para facilitar a utilização de datas (da classe `java.util.Date`) e também seguir nossa sequência padrão de datas.
 
 ### Modo de Uso ###
@@ -8,3 +8,5 @@ A classe EasyDate serve para facilitar a utilização de datas (da classe `java.
 **Obs:** É possível que a mesma seja transformada em classe/métodos estáticos, podendo ser utilizado diretamente com:  
 `Date data = EasyDate.toDate(dia, mes, ano);`  
 Sem a necessidade de uma instância.
+
+[EasyDate]: https://github.com/PrintFSolutions/Educake/blob/master/src/main/java/io/github/printf/educake/controller/EasyDate.java
