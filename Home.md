@@ -1,4 +1,4 @@
-#Seja bem vindo(a) ao Educake wiki!
+#Seja bem vindo(a) ao Educake WIKI!
 
 Aqui serão mostradas algumas classes úteis para utilização no projeto.
 
